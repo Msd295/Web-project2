@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MRB PR 2.5</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+</head>
+
+<body>
+  <img class="image-gradint" src="gradient.png" alt="gradient">
+  <div class="layer-blue"></div>
+
+  <div class="container">
+    <header>
+      <h1 data-aos="fade-down" data-aos-duration="1500" class="logo">MRB</h1>
+
+      <nav>
+        <a data-aos="fade-down" data-aos-delay="1500" href="#">COMPANY</a>
+        <a data-aos="fade-down" data-aos-delay="2000" href="#">FEATURES</a>
+        <a data-aos="fade-down" data-aos-delay="2500" href="#">RESOURCES</a>
+        <a data-aos="fade-down" data-aos-delay="3000" href="#">DOCS</a>
+      </nav>
+
+      <a
+        data-aos="fade-down"
+        data-aos-delay="1500"
+        href="signin.html"
+        class="btn-signup"
+      >
+        SIGN IN
+      </a>
+    </header>
+
+    <main>
+      <div class="content">
+        <div
+          class="tag-box"
+          data-aos="fade-zoom-in"
+          data-aos-easing="ease-in-back"
+          data-aos-delay="1500"
+          data-aos-offset="0"
+        >
+          <div class="tag">INTRODUCING &#9662;</div>
+        </div>
+
+        <h1
+          data-aos="fade-zoom-in"
+          data-aos-easing="ease-in-back"
+          data-aos-delay="2000"
+          data-aos-offset="0"
+        >
+          EMAIL FOR<br>DEVELOPERS
+        </h1>
+
+        <p
+          class="description"
+          data-aos="fade-zoom-in"
+          data-aos-easing="ease-in-back"
+          data-aos-delay="2500"
+          data-aos-offset="0"
+        >
+          The best way to reach humans instead of spam folders, deliver
+          transactional and marketing emails at scale.
+        </p>
+
+        <div
+          class="buttons"
+          data-aos="fade-zoom-in"
+          data-aos-easing="ease-in-back"
+          data-aos-delay="3000"
+          data-aos-offset="0"
+        >
+          <a href="#" class="btn-get-started">Documentation &gt;</a>
+          <a href="#" class="btn-signing-main">Get started &gt;</a>
+        </div>
+      </div>
+
+      <spline-viewer
+        class="robot-3d"
+        url="https://prod.spline.design/aG8t3iYx17vTc9Fx/scene.splinecode"
+        data-aos="fade-zoom-in"
+        data-aos-easing="ease-in-back"
+        data-aos-delay="3000"
+        data-aos-offset="0"
+      ></spline-viewer>
+    </main>
+  </div>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <h2 class="footer-logo">MRB</h2>
+        <p>
+          Premium email infrastructure for developers.<br>
+          Fast, secure and scalable.
+        </p>
+      </div>
+
+      <div class="footer-links">
+        <div>
+          <h4>Company</h4>
+          <a href="#">About</a>
+          <a href="#">Careers</a>
+          <a href="#">Contact</a>
+        </div>
+
+        <div>
+          <h4>Product</h4>
+          <a href="#">Features</a>
+          <a href="#">Pricing</a>
+          <a href="#">Docs</a>
+        </div>
+
+        <div>
+          <h4>Legal</h4>
+          <a href="#">Privacy</a>
+          <a href="#">Terms</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      © 2026 MRB. All rights reserved.
+    </div>
+  </footer>
+
+  <script type="module" src="https://unpkg.com/@splinetool/viewer@1.12.39/build/spline-viewer.js"></script>
+  <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+
+  <script>
+    AOS.init();
+
+    const footer = document.querySelector('.site-footer');
+
+    const footerObserver = new IntersectionObserver(
+      (entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            footer.classList.add('footer-show');
+          }
+        });
+      },
+      { threshold: 0.2 }
+    );
+
+    footerObserver.observe(footer);
+  </script>
+</body>
+</html>
